@@ -78,37 +78,11 @@ Relocate where applicable.
 8. If the application should be redesigned to improve scalability/maintainability, consider Refactor. 
 9. If the current environment remains appropriate, consider Retain. 
 10. Document risks and migration prerequisites. 
-5. Worked Example / Design 
-Application 
-Assessment 
-Strategy 
-Legacy ERP 
-Justification 
-Critical, complex 
-dependencies 
-Retain 
-High change risk; 
-reassess later 
-VM-based Web App 
-Cloud compatible 
-Rehost 
-Low code change; fast 
-migration 
-Old Reporting Tool 
-Low usage 
-Retire 
-HR capability 
-Limited continuing value 
-SaaS alternative 
-Repurchase 
-Replace custom capability 
-with SaaS 
-Custom Monolith 
-High value, modernization 
-required 
-Refactor 
-Improve architecture and 
-maintainability 
+5. Worked Example / Design
+
+Role ,Allowed Access ,Restricted Access, Control
+
+Cloud Admin ,Administration ,No shared credentials,MFA + approval 
 7. Implementation 
 Excel scoring columns can be: Business Value 1–5, Cloud Readiness 1–5, Technical Debt 1–5, 
 Modernization Need 1–5, Dependency Risk 1–5. Do not use the score as an automatic answer; use it to 
