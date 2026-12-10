@@ -78,26 +78,6 @@ Relocate where applicable.
 8. If the application should be redesigned to improve scalability/maintainability, consider Refactor. 
 9. If the current environment remains appropriate, consider Retain. 
 10. Document risks and migration prerequisites. 
-5. Worked Example / Design
-
-Role ,Allowed Access ,Restricted Access, Control
-
-Cloud Admin ,Administration ,No shared credentials,MFA + approval 
-
-
-Developer ,Deploy approved application resources,Unrestricted IAM/admin ,Role-based access
-
-
-
-
-Auditor ,Read configuration/logs ,Create/delete resources ,ReadOnly 
-
-
-
-
-Read Only,Read approved services ,Create/update/delete ,Read-only
-
-
 
 
 7. Implementation 
@@ -133,27 +113,29 @@ means a user or workload receives only the permissions required for its job.
 9. Schedule periodic access reviews. 
 10. Test each role with an allowed and a denied action. 
 11. Document the approval process for privileged access. 
-5. Worked Example / Design 
-Role 
-Allowed Access 
-Restricted Access 
-Cloud Admin 
-Administration 
-No shared credentials 
-Control 
-Developer 
-MFA + approval 
-Deploy approved 
-application resources 
-Unrestricted IAM/admin 
-Role-based access 
-Auditor 
-Read configuration/logs 
-Create/delete resources 
-ReadOnly 
-Read-only 
-Read approved services 
-Create/update/delete 
+
+
+5. Worked Example / Design
+
+Role ,Allowed Access ,Restricted Access, Control
+
+Cloud Admin ,Administration ,No shared credentials,MFA + approval 
+
+
+Developer ,Deploy approved application resources,Unrestricted IAM/admin ,Role-based access
+
+
+
+
+Auditor ,Read configuration/logs ,Create/delete resources ,ReadOnly 
+
+
+
+
+Read Only,Read approved services ,Create/update/delete ,Read-only
+
+
+
 7. Implementation 
 Read-only 
 AWS example sequence: IAM → Users/Groups/Roles → create role/group → attach narrowly scoped policies → 
