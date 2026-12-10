@@ -83,6 +83,23 @@ Relocate where applicable.
 Role ,Allowed Access ,Restricted Access, Control
 
 Cloud Admin ,Administration ,No shared credentials,MFA + approval 
+
+
+Developer ,Deploy approved application resources,Unrestricted IAM/admin ,Role-based access
+
+
+
+
+Auditor ,Read configuration/logs ,Create/delete resources ,ReadOnly 
+
+
+
+
+Read Only,Read approved services ,Create/update/delete ,Read-only
+
+
+
+
 7. Implementation 
 Excel scoring columns can be: Business Value 1–5, Cloud Readiness 1–5, Technical Debt 1–5, 
 Modernization Need 1–5, Dependency Risk 1–5. Do not use the score as an automatic answer; use it to 
