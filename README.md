@@ -21,29 +21,36 @@ supported.
 8. Define what happens if one application instance, one availability zone, one connectivity path or the primary 
 database fails. 
 9. Add backup and operational runbooks. 
-5. Worked Example / Design 
-Layer 
-Design 
-Users 
-DNS / traffic routing 
-Failure Handling 
-Connectivity 
-Route to healthy endpoint 
-Two independent paths 
-Web/App 
-Fail over to secondary path 
-Load balancer + 2+ instances in 
-separate AZs 
-Database 
-Primary + replicated standby 
-Remove unhealthy instance 
-Promote/reconnect according to DR 
-design 
-On-prem 
-Redundant servers/network 
-Operations 
-Use alternate component/path 
-Monitoring + logs + alerts 
+
+
+
+5. Worked Example / Design
+
+ 
+Layer ,Design ,Failure Handling
+
+
+Users,DNS / traffic routing ,Route to healthy endpoint 
+
+
+
+Connectivity ,Two independent paths ,Fail over to secondary path 
+
+
+
+Web/App ,Load balancer + 2+ instances in separate AZs ,Remove unhealthy instance 
+
+
+Database,Primary + replicated standby ,Promote/reconnect according to DR design 
+
+
+On-prem ,Redundant servers/network ,Use alternate component/path
+
+
+Operations,Monitoring + logs + alerts,Trigger incident/runbook 
+
+
+
 7. Implementation 
 Trigger incident/runbook 
 Draw.io flow: Users → DNS/Traffic Router → Load Balancer → App AZ-1 + App AZ-2 → Database 
@@ -78,6 +85,31 @@ Relocate where applicable.
 8. If the application should be redesigned to improve scalability/maintainability, consider Refactor. 
 9. If the current environment remains appropriate, consider Retain. 
 10. Document risks and migration prerequisites. 
+
+
+5. Worked Example / Design
+
+
+ 
+Application ,Assessment ,Strategy ,Justification
+
+Legacy ERP ,Critical, complex dependencies ,Retain High change risk reassess later
+
+
+
+VM-based Web App , Cloud compatible , Rehost, Low code change fast migration 
+
+
+
+Old Reporting Tool ,Low usage ,Retire,Limited continuing value 
+
+
+
+HR capability ,SaaS alternative ,Repurchase,Replace custom capability with SaaS 
+
+
+Custom Monolith , High value modernization required ,Refactor,Improve architecture and maintainability 
+
 
 
 7. Implementation 
